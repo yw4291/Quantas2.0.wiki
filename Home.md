@@ -47,7 +47,8 @@ Note that we are using Human hg19 as a  exemplary genome here.
 # Run the pipeline
 For example, calculating the splicing site usage(SSU) from FASTQ file:
 ```bash
-snakemake -s ./example/Quantas_SSU.smk -j 16k -j 4    #--rerun-incomplete, add this parameter if you rerun the pipeline
+#--rerun-incomplete, add this parameter if you rerun the pipeline
+snakemake -s ./example/Quantas_SSU.smk -j 16k -j 4    
 ```
 
 # Results
