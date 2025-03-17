@@ -12,7 +12,7 @@ Simply download the whole Quantas2.0 folder to somewhere. No installation is nee
 
 You will furthermore need one of conda / miniconda / anaconda.
 
-First, install micromamba locally or on your cluster. Then, use that to install and activate the snackm environment, from within the main Quantas2.0 directory:
+First, install conda locally or on your cluster. Then, use that to install and activate the snackm environment, from within the main Quantas2.0 directory:
 
 
 # Preparing the environment
@@ -39,7 +39,7 @@ fastq_dir: "/example"
 genome_dir: "/example" #genomefile file directory
 output_dir_mapping: "results/step1_mapping" #Default output directory
 ```
-we copied the config/config.yaml to the example directory, and adjusts the paths in the  config.yaml are needed. All other settings are left at their defaults.
+The config/config.yaml was copied to the example directory, and adjusts the paths in the  config.yaml are needed. All other settings are left at their defaults.
 
 Note that we are using Human hg19 as a  exemplary genome here.
 
@@ -48,7 +48,7 @@ Note that we are using Human hg19 as a  exemplary genome here.
 For example, calculating the splicing site usage(SSU) from FASTQ file:
 ```bash
 #--rerun-incomplete, add this parameter if you rerun the pipeline
-snakemake -s ./example/Quantas_SSU.smk -j 16k -j 4    
+snakemake -s ./example/Quantas_SSU.smk -j 16 #use 16 CPU cores
 ```
 
 # Results
