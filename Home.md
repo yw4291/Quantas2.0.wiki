@@ -56,6 +56,7 @@ The output directory of all analysis steps are under `./results`. In the `result
 
 Note that all the output direcotry settings could be costumized by changing the parameters in `config.yaml`.
 
+# Issues
 For **questions, bug reports, and feature requests**,
 [open an issue](https://github.com/yw4291/Quantas2.0/issues).
 
